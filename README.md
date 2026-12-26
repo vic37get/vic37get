@@ -1,28 +1,26 @@
-### Olá, eu sou o Victor 👋
+# Victor Ribeiro da Silva
 
-<p>
+Machine Learning Engineer com foco em NLP, LLMs e pipelines de documentos.
 
-## Sobre mim
-- 👨‍🎓 Mestrando em Engenharia Elétrica | UFPI
-- 🎓 Graduado em Ciência da Computação | UFPI
-- 🖥️ Técnico em Eletrônica | IFPI
-- 🌍 Explorando novas tecnologias e desenvolvendo soluções.
+Trabalho com extração e processamento de documentos em larga escala, incluindo OCR, chunking, embeddings, busca semântica e APIs assíncronas. Minha atuação combina pesquisa e prática na aplicação de NLP e LLMs a domínios regulados, como contratações públicas, saúde e segurança, com atenção a avaliação, reprodutibilidade e segurança de modelos.
 
----
-<br>
+Mestrando em Engenharia Elétrica pela UFPI e graduado em Ciência da Computação pela mesma instituição. Autor de cinco artigos em periódicos, incluindo IEEE Access e Journal of the Brazilian Computer Society. Resido em Timon, Maranhão, Brasil.
 
-<a href="https://github.com/vic37get">
-    <!-- <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vic37get&count_private=true&show_icons=true&theme=light" /> -->
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=vic37get&count_private=true&layout=compact&langs_count=8&theme=light"/>
-</a>
-</p>
-          
+## Projetos em destaque
 
-#### Contato:
-<div>
-<a href="https://www.linkedin.com/in/victor-ribeiro-silvaa" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" rel="noopener noreferrer"></a>
-<a href="https://huggingface.co/vic35get" target="_blank" rel="noopener noreferrer">
-    <img src="http://huggingface.co/front/assets/huggingface_logo.svg" width="30" height="30">
-</a>
-</div>
+- [HelBERTModel](https://github.com/vic37get/HelBERTModel): modelo de linguagem pré-treinado no domínio de contratações públicas, a partir de textos de editais de licitação. Resultado do meu trabalho de conclusão de curso.
+- [object-readability](https://github.com/vic37get/object-readability): classificação da legibilidade da seção "objeto" de editais de licitação com LLMs.
+- [nhtsa-complaint-classifier](https://github.com/vic37get/nhtsa-complaint-classifier): pipeline completa de classificação de reclamações veiculares da NHTSA com BERT.
+- [qnlp-scientometrics](https://github.com/vic37get/qnlp-scientometrics): análise cientométrica de Quantum Natural Language Processing.
 
+## Tecnologias
+
+Python, PyTorch, Transformers, FastAPI, RabbitMQ, Elasticsearch, PostgreSQL, MongoDB, Docker, OCR com olmOCR e Docling, embeddings e busca semântica.
+
+## Foco atual
+
+Aprofundamento em fundamentos de Machine Learning e Deep Learning, com implementação de algoritmos do zero, e em engenharia de ML: CI/CD, deploy, avaliação de modelos e observabilidade.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/victor-ribeiro-silvaa) · [Hugging Face](https://huggingface.co/vic35get)
