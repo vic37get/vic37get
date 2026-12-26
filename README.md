@@ -6,6 +6,9 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-victor--ribeiro--silvaa-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-ribeiro-silvaa)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-vic35get-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/vic35get)
+[![Lattes](https://img.shields.io/badge/Lattes-CNPq-005CA9?style=flat-square)](http://lattes.cnpq.br/6661209653139694)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-perfil-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=lhph1dcAAAAJ&hl=pt-BR)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--3594--8853-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-3594-8853)
 
 </div>
 
