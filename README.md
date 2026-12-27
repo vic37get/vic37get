@@ -21,7 +21,6 @@ Trabalho com extração e processamento de documentos em larga escala, incluindo
 - Machine Learning Engineer, com atuação em NLP e LLMs aplicados a documentos
 - Artigos publicados em periódicos, incluindo IEEE Access e Journal of the Brazilian Computer Society
 - Autor do HelBERT, modelo de linguagem para o domínio de contratações públicas
-- Resido em Timon, Maranhão, Brasil
 
 ## Projetos em destaque
 
